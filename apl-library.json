@@ -1,20 +1,20 @@
 {
-  "name": "aegra_api",
-  "package": "aegra-api",
-  "version": "1.0.0",
-  "title": "مكتبة aegra_api — مكتبة aegra_api للغة APL للغة APL",
-  "description": "مكتبة aegra_api للغة APL. كلمات عربية للغة APL تلف حزمة aegra_api.",
-  "entry": "aegra_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aegra-api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aegra_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aegra_api"
+ "name": "aegra_api",
+ "package": "aegra-api",
+ "version": "1.0.0",
+ "title": "مكتبة aegra_api للغة APL",
+ "description": "مكتبة aegra_api للغة APL. كلمات عربية للغة APL تلف حزمة aegra_api.",
+ "entry": "aegra_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aegra-api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aegra_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aegra_api"
 }
